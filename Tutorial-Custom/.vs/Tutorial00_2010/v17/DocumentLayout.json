@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D10000-96D0-4629-88B8-122C0256058C}|Tutorial00_2010.vcxproj|C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\render.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D3D10000-96D0-4629-88B8-122C0256058C}|Tutorial00_2010.vcxproj|solutionrelative:render.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D10000-96D0-4629-88B8-122C0256058C}|Tutorial00_2010.vcxproj|C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\render.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D3D10000-96D0-4629-88B8-122C0256058C}|Tutorial00_2010.vcxproj|solutionrelative:render.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D10000-96D0-4629-88B8-122C0256058C}|Tutorial00_2010.vcxproj|C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\Tutorial03.fx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D3D10000-96D0-4629-88B8-122C0256058C}|Tutorial00_2010.vcxproj|solutionrelative:Tutorial03.fx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D10000-96D0-4629-88B8-122C0256058C}|Tutorial00_2010.vcxproj|C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D3D10000-96D0-4629-88B8-122C0256058C}|Tutorial00_2010.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tutorial03.fx",
+              "DocumentMoniker": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\Tutorial03.fx",
+              "RelativeDocumentMoniker": "Tutorial03.fx",
+              "ToolTip": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\Tutorial03.fx",
+              "RelativeToolTip": "Tutorial03.fx",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-25T05:07:56.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "render.hpp",
+              "DocumentMoniker": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\render.hpp",
+              "RelativeDocumentMoniker": "render.hpp",
+              "ToolTip": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\render.hpp",
+              "RelativeToolTip": "render.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T06:59:09.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "render.cpp",
+              "DocumentMoniker": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\render.cpp",
+              "RelativeDocumentMoniker": "render.cpp",
+              "ToolTip": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\render.cpp",
+              "RelativeToolTip": "render.cpp",
+              "ViewState": "AgIAAB8BAAAAAAAAAAAqwFkBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-23T03:11:23.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial-Custom\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-18T03:06:31.098Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

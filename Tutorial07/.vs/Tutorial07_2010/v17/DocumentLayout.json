@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial07\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D29C6982-A589-4081-89B1-91E78D7C41E2}|Tutorial07_2010.vcxproj|C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial07\\Tutorial07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D29C6982-A589-4081-89B1-91E78D7C41E2}|Tutorial07_2010.vcxproj|solutionrelative:Tutorial07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tutorial07.cpp",
+              "DocumentMoniker": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial07\\Tutorial07.cpp",
+              "RelativeDocumentMoniker": "Tutorial07.cpp",
+              "ToolTip": "C:\\Users\\budnarae\\Desktop\\DirectX_tutorial\\Tutorial07\\Tutorial07.cpp",
+              "RelativeToolTip": "Tutorial07.cpp",
+              "ViewState": "AgIAAHEAAAAAAAAAAAApwIUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-01T08:04:33.663Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
